@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+    <head>
+        <script type="text/javascript">
+            const ua = navigator.userAgent.toLowerCase();
+const hasMultiTouch = navigator.maxTouchPoints > 1; // マルチタッチ対応かどうかを判定
+  
+if (ua.includes('android')) {
+			location.href = 'https://play.google.com/store/apps/details?id=jp.kenketsu.blood_donation_card';
+} else if (ua.includes('mac os x') && hasMultiTouch) {
+                    location.href = 'https://apps.apple.com/jp/app/%E7%8C%AE%E8%A1%80web%E4%BC%9A%E5%93%A1%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9-%E3%83%A9%E3%83%96%E3%83%A9%E3%83%83%E3%83%89/id1629819569';
+} else if (ua.includes('mac os x') && !hasMultiTouch) {
+			location.href = 'https://www.kenketsu.jp/Login?startURL=%2F';
+} else if (ua.includes('windows')) {
+			location.href = 'https://www.kenketsu.jp/Login?startURL=%2F';
+} else {
+  alert("判定不可");
+}
+
+        </script>
+    </head>
+    <body>
+        <h1>リダイレクト専用ページです。ページが変わらない場合は下のリンクを押してください。</h1>
+	    <a href="https://apps.apple.com/jp/app/%E7%8C%AE%E8%A1%80web%E4%BC%9A%E5%93%A1%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9-%E3%83%A9%E3%83%96%E3%83%A9%E3%83%83%E3%83%89/id1629819569">iPhone</a>
+	    <a href="https://play.google.com/store/apps/details?id=jp.kenketsu.blood_donation_card">Android</a>
+    </body>
+</html>
